@@ -26,8 +26,8 @@ public class AdminUserController {
         this.registrarUseCase = registrarUseCase;
     }
 
-    @PostMapping("/users")
-    public ResponseEntity<Map<String, Object>> register(@RequestBody AuthController.AuthRequest req) {
+    @GetMapping("/users")
+    public ResponseEntity<Map<String, Object>> listar(@RequestBody AuthController.AuthRequest req) {
         System.out.println("Email: " + req.email());
         System.out.println("Password: " + req.password());
         System.out.println("Nombre: " + req.nombre());

@@ -2,9 +2,11 @@ package com.ari.pestaltoke.infraestructure.adapter.out.persistence.lead;
 
 import com.ari.pestaltoke.application.port.out.lead.LeadRepositoryPort;
 import com.ari.pestaltoke.domain.model.lead.Lead;
+import org.springframework.stereotype.Component;
 
 import java.util.Optional;
 
+@Component
 public class JpaLeadAdapter implements LeadRepositoryPort {
     private final LeadJpaRepository leadRepo;
 
