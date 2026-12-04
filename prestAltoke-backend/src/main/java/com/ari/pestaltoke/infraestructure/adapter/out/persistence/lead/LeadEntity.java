@@ -58,19 +58,35 @@ public class LeadEntity {
         this.celular = celular;
     }
 
-    public Long getAsesor() {
-        return asesorId;
-    }
-
-    public void setAsesor(Long asesorId) {
-        this.asesorId = asesorId;
-    }
-
     public Canal_atencion getCanalAtencion() {
         return canalAtencion;
     }
 
     public void setCanalAtencion(Canal_atencion canalAtencion) {
         this.canalAtencion = canalAtencion;
+    }
+
+    public boolean isConsentimientoDatos() {
+        return consentimientoDatos;
+    }
+
+    public void setConsentimientoDatos(boolean consentimientoDatos) {
+        this.consentimientoDatos = consentimientoDatos;
+    }
+
+    public boolean isConsentimientoComercial() {
+        return consentimientoComercial;
+    }
+
+    public void setConsentimientoComercial(boolean consentimientoComercial) {
+        this.consentimientoComercial = consentimientoComercial;
+    }
+
+    public Long getAsesorId() {
+        return asesorId;
+    }
+
+    public void setAsesorId(Long asesorId) {
+        this.asesorId = asesorId;
     }
 }

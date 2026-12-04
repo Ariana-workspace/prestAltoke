@@ -4,10 +4,12 @@ import com.ari.pestaltoke.domain.model.canal_atencion.Canal_atencion;
 import com.ari.pestaltoke.domain.model.codigo_asesor.Asesor;
 import com.ari.pestaltoke.domain.model.lead.Lead;
 
-public interface AsesorarLead {
-    Lead asesorar(
-            Long idLead,
-            Asesor asesor,
+public interface RegistrarLeadUseCase {
+    Lead crearLead(
+            String correo,
+            String dni,
+            String celular,
+            Long asesorId,
             Canal_atencion canalAtencion
     );
 }
