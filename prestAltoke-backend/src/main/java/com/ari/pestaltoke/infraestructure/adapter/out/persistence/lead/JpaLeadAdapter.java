@@ -6,18 +6,52 @@ import com.ari.pestaltoke.domain.model.lead.Lead;
 import java.util.Optional;
 
 public class JpaLeadAdapter implements LeadRepositoryPort {
+    private final LeadJpaRepository leadRepo;
+
+    public JpaLeadAdapter(LeadJpaRepository leadRepo) {
+        this.leadRepo = leadRepo;
+    }
+
     @Override
     public Optional<Lead> buscarPorCorreo(String correo) {
-        return Optional.empty();
+        return leadRepo.findByCorreo(correo).map(this::aDominio);
     }
 
     @Override
     public Lead guardarLead(Lead lead) {
-        return null;
+        LeadEntity l = new LeadEntity();
+        l.setId(lead.getId());
+        l.setCorreo(lead.getCorreo());
+        l.setDni(lead.getDni());
+        l.setCelular(lead.getCelular());
+        l.setCanalAtencion(lead.getCanalAtencion());
+        l.setAsesorId(lead.getAsesorId());
+        l.setConsentimientoComercial(lead.isConsentimientoComercial());
+        l.setConsentimientoDatos(lead.isConsentimientoDatos());
+        return aDominio(leadRepo.save(l));
     }
 
     @Override
     public Lead editarConsentimientos(Long id, boolean consentimientoDatos, boolean consentimientoComercial) {
-        return null;
+        LeadEntity l = leadRepo.findById(id).orElseThrow(() -> new RuntimeException("No existe tal id"));
+        l.setConsentimientoDatos(consentimientoDatos);
+        l.setConsentimientoComercial(consentimientoComercial);
+        return aDominio(leadRepo.save(l));
+    }
+
+    @Override
+    public boolean existePorCorreo(String correo) {
+        return leadRepo.existsByCorreo(correo);
+    }
+
+    private Lead aDominio(LeadEntity lead){
+        return new Lead(
+                lead.getId(),
+                lead.getCorreo(),
+                lead.getDni(),
+                lead.getCelular(),
+                lead.getCanalAtencion(),
+                lead.getAsesorId()
+        );
     }
 }

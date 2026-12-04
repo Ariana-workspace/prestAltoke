@@ -14,11 +14,14 @@ public class Lead {
     private boolean consentimientoDatos;
     private boolean consentimientoComercial;
 
-    public Lead(Long id, String correo, String dni, String celular) {
+    public Lead(Long id, String correo, String dni, String celular,
+                Canal_atencion canalAtencion, Long asesorId) {
         this.id = id;
         this.correo = correo;
         this.dni = dni;
         this.celular = celular;
+        this.canalAtencion = canalAtencion;
+        this.asesorId = asesorId;
     }
 
     public Lead(Long id, String correo, String dni, String celular, Long asesorId, Canal_atencion canalAtencion, boolean consentimientoDatos, boolean consentimientoComercial) {
