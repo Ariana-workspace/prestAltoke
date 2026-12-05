@@ -9,4 +9,5 @@ public interface LeadRepositoryPort {
     Lead guardarLead(Lead lead);
     Lead editarConsentimientos(Long id,boolean consentimientoDatos, boolean consentimientoComercial);
     boolean existePorCorreo(String correo);
+
 }
