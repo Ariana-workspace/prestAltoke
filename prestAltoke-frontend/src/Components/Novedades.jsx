@@ -1,4 +1,4 @@
-import "../styles/Novedades.css"
+import "./styles/Novedades.css";
 const Novedades = () => {
   return (
     <div className='container-novedades'>

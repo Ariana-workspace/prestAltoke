@@ -3,17 +3,18 @@ package com.ari.pestaltoke.domain.model.lead;
 import lombok.Data;
 
 import java.time.LocalDateTime;
+import java.time.LocalTime;
 
 @Data
 public class PinOtp {
     private final Long id;
     private final String celular;
     private final String pinHasheado;
-    private final LocalDateTime vencimiento;
+    private final LocalTime vencimiento;
     private int intentos;
     private boolean validado;
 
-    public PinOtp(Long id, String celular, String pinHasheado, LocalDateTime vencimiento, Integer intentos, boolean validado) {
+    public PinOtp(Long id, String celular, String pinHasheado, LocalTime vencimiento, Integer intentos, boolean validado) {
         this.id = id;
         this.celular = celular;
         this.pinHasheado = pinHasheado;
@@ -34,7 +35,7 @@ public class PinOtp {
         return pinHasheado;
     }
 
-    public LocalDateTime getVencimiento() {
+    public LocalTime getVencimiento() {
         return vencimiento;
     }
 
@@ -53,6 +54,6 @@ public class PinOtp {
        this.validado = true;
     }
     public boolean estaVencido(){
-        return LocalDateTime.now().isAfter(getVencimiento());
+        return LocalTime.now().isAfter(getVencimiento());
     }
 }
