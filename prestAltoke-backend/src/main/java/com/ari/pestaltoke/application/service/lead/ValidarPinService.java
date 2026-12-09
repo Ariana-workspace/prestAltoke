@@ -1,10 +1,13 @@
 package com.ari.pestaltoke.application.service.lead;
 
+import com.ari.pestaltoke.application.port.in.lead.ValidarPinUseCase;
 import com.ari.pestaltoke.application.port.out.lead.PinOtpRepositoryPort;
 import com.ari.pestaltoke.application.port.out.usuario.PasswordPort;
 import com.ari.pestaltoke.domain.model.lead.PinOtp;
+import org.springframework.stereotype.Service;
 
-public class ValidarPinService {
+@Service
+public class ValidarPinService implements ValidarPinUseCase {
     private final PinOtpRepositoryPort pinOtpRepositoryPort;
     private final PasswordPort passwordPort;
 
@@ -13,7 +16,7 @@ public class ValidarPinService {
         this.passwordPort = passwordPort;
     }
 
-    private void validarPin(String celular, String pin){
+    public void validarPin(String celular, String pin){
         PinOtp p =pinOtpRepositoryPort.buscarUltimoPorCelular(celular)
                 .orElseThrow(() -> new RuntimeException("No existe el número de celular"));
         if(p.estaVencido()){
@@ -27,7 +30,6 @@ public class ValidarPinService {
             p.registrarIntento();
             pinOtpRepositoryPort.guardar(p);
             throw new RuntimeException("Pin incorrecto🐤🔪");
-
         }
     }
 

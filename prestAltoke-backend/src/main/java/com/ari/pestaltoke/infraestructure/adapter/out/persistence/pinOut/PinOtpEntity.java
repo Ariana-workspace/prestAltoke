@@ -16,7 +16,7 @@ public class PinOtpEntity {
     @Column(nullable = false)
     private String pinHasheado;
     @Column(nullable = false)
-    private LocalTime vencimiento;
+    private LocalDateTime vencimiento;
     @Column(nullable = false)
     private int intentos;
     @Column(nullable = false)
@@ -47,11 +47,11 @@ public class PinOtpEntity {
         this.pinHasheado = pinHasheado;
     }
 
-    public LocalTime getVencimiento() {
+    public LocalDateTime getVencimiento() {
         return vencimiento;
     }
 
-    public void setVencimiento(LocalTime vencimiento) {
+    public void setVencimiento(LocalDateTime vencimiento) {
         this.vencimiento = vencimiento;
     }
 

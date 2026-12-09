@@ -1,7 +1,5 @@
 package com.ari.pestaltoke.infraestructure.adapter.out.persistence.lead;
 
-import com.ari.pestaltoke.domain.model.canal_atencion.Canal_atencion;
-import com.ari.pestaltoke.domain.model.codigo_asesor.Asesor;
 import jakarta.persistence.*;
 
 
@@ -20,7 +18,7 @@ public class LeadEntity {
     @Column(name = "asesor_id", nullable = false)
     private Long asesorId;
     @Column(nullable = false)
-    private Canal_atencion canalAtencion;
+    private Long canalAtencion;
     @Column(nullable = false)
     private boolean consentimientoDatos;
     @Column(nullable = false)
@@ -58,11 +56,11 @@ public class LeadEntity {
         this.celular = celular;
     }
 
-    public Canal_atencion getCanalAtencion() {
+    public Long getCanalAtencion() {
         return canalAtencion;
     }
 
-    public void setCanalAtencion(Canal_atencion canalAtencion) {
+    public void setCanalAtencion(Long canalAtencion) {
         this.canalAtencion = canalAtencion;
     }
 

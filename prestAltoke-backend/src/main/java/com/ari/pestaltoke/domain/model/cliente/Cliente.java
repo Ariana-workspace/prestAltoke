@@ -1,6 +1,5 @@
 package com.ari.pestaltoke.domain.model.cliente;
 
-import com.ari.pestaltoke.domain.model.canal_atencion.Canal_atencion;
 import lombok.Data;
 
 @Data

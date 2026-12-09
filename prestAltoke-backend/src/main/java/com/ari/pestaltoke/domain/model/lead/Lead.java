@@ -1,6 +1,5 @@
 package com.ari.pestaltoke.domain.model.lead;
 
-import com.ari.pestaltoke.domain.model.canal_atencion.Canal_atencion;
 import lombok.Data;
 
 @Data
@@ -10,12 +9,12 @@ public class Lead {
     private final String dni;
     private final String celular;
     private Long asesorId;
-    private Canal_atencion canalAtencion;
+    private Long canalAtencion;
     private boolean consentimientoDatos;
     private boolean consentimientoComercial;
 
     public Lead(Long id, String correo, String dni, String celular,
-                Canal_atencion canalAtencion, Long asesorId) {
+                Long canalAtencion, Long asesorId) {
         this.id = id;
         this.correo = correo;
         this.dni = dni;
@@ -24,7 +23,7 @@ public class Lead {
         this.asesorId = asesorId;
     }
 
-    public Lead(Long id, String correo, String dni, String celular, Long asesorId, Canal_atencion canalAtencion, boolean consentimientoDatos, boolean consentimientoComercial) {
+    public Lead(Long id, String correo, String dni, String celular, Long asesorId, Long canalAtencion, boolean consentimientoDatos, boolean consentimientoComercial) {
         this.id = id;
         this.correo = correo;
         this.dni = dni;
@@ -63,7 +62,7 @@ public class Lead {
         return asesorId;
     }
 
-    public Canal_atencion getCanalAtencion() {
+    public Long getCanalAtencion() {
         return canalAtencion;
     }
 }

@@ -5,12 +5,12 @@ import com.ari.pestaltoke.application.port.out.lead.PinOtpRepositoryPort;
 import com.ari.pestaltoke.application.port.out.lead.SmsPort;
 import com.ari.pestaltoke.application.port.out.usuario.PasswordPort;
 import com.ari.pestaltoke.domain.model.lead.PinOtp;
-import org.springframework.security.core.parameters.P;
+import org.springframework.stereotype.Service;
 
 import java.security.SecureRandom;
+import java.time.LocalDateTime;
 
-import static java.time.LocalTime.now;
-
+@Service
 public class EnviarPinService implements PinUseCase {
     private final SmsPort smsPort;
     private final PasswordPort passwordPort;
@@ -26,12 +26,12 @@ public class EnviarPinService implements PinUseCase {
     @Override
     public void enviarPin(String celular) {
         String pin = String.format("%04d", new SecureRandom().nextInt(10000));
-        passwordPort.hashear(pin);
+        String hash = passwordPort.hashear(pin);
         PinOtp nuevo = new PinOtp(
                 null,
                 celular,
-                pin,
-                now().plusMinutes(5),
+                hash,
+                LocalDateTime.now().plusMinutes(5),
                 0,
                 false
         );

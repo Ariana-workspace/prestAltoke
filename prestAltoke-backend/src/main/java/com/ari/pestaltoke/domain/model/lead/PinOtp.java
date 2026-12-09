@@ -10,11 +10,11 @@ public class PinOtp {
     private final Long id;
     private final String celular;
     private final String pinHasheado;
-    private final LocalTime vencimiento;
+    private final LocalDateTime vencimiento;
     private int intentos;
     private boolean validado;
 
-    public PinOtp(Long id, String celular, String pinHasheado, LocalTime vencimiento, Integer intentos, boolean validado) {
+    public PinOtp(Long id, String celular, String pinHasheado, LocalDateTime vencimiento, Integer intentos, boolean validado) {
         this.id = id;
         this.celular = celular;
         this.pinHasheado = pinHasheado;
@@ -35,7 +35,7 @@ public class PinOtp {
         return pinHasheado;
     }
 
-    public LocalTime getVencimiento() {
+    public LocalDateTime getVencimiento() {
         return vencimiento;
     }
 
@@ -54,6 +54,6 @@ public class PinOtp {
        this.validado = true;
     }
     public boolean estaVencido(){
-        return LocalTime.now().isAfter(getVencimiento());
+        return LocalDateTime.now().isAfter(getVencimiento());
     }
 }
