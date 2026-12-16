@@ -1,0 +1,6 @@
+@prestAltoke_NET_HostAddress = http://localhost:5291
+
+GET {{prestAltoke_NET_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

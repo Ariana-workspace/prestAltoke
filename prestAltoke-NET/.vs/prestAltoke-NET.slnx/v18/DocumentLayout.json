@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6434D63-B996-478A-B8C4-78EFA468A642}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C6434D63-B996-478A-B8C4-78EFA468A642}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6434D63-B996-478A-B8C4-78EFA468A642}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6434D63-B996-478A-B8C4-78EFA468A642}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Program.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Program.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T22:20:10.283Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\appsettings.json",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\appsettings.json",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\appsettings.json",
+              "RelativeToolTip": "prestAltoke-NET\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T22:16:13.828Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
