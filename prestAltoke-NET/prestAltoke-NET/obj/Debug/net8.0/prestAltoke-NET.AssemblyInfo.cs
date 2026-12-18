@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("prestAltoke-NET")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+daa5c885deec61e45ee974688ed831c3f8f5ee09")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+473199f6ac9190a18973c0c2d1172e40d6d071e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("prestAltoke-NET")]
 [assembly: System.Reflection.AssemblyTitleAttribute("prestAltoke-NET")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -3,18 +3,19 @@ const Recuperacion = () => {
   return (
     <div className="container-recu">
       
-      <img src='./public/icons/fondo.png'/>
+      <img className="img-recuperacion" src='./public/icons/fondo.png'/>
       <div className="cont-form">
-        <form>
-          <h1>Recupera tu cuenta</h1>
-          <p>Por seguridad ingresa tu correo para enviarte el enlace de recuperación</p>
-          <div className="divs">
+        <form className="form-recu">
+          <h1 className="recu-ti">Recupera tu cuenta</h1>
+          <p className="recu-p">Por seguridad es necesario crear una nueva contraseña para continuar</p>
+          <div className="divs-recu">
             <div class="input-container">
-          <img src="/public/icons/correo-electronico.png" alt="email"/>
-          <input type="email" placeholder="Escribe tu correo"/>
+          <img className="recu" src="/public/icons/candado.png" alt="email"/>
+
+          <input className="input-recu" type="email" placeholder="Escribe tu correo"/>
           </div>
           </div>
-          
+
           <button className="btn-pass">Enviar enlace</button>
         </form>
 

@@ -5,6 +5,7 @@
     flex-wrap: wrap;
     background-color: rgb(8, 6, 16);
     align-items: flex-start;
+    font-family: Open Sans, sans-serif;;
 }
 .img-banner-home{
     width: 100%;
@@ -56,27 +57,30 @@
     font-weight: bold;
 }
 .texto-c p{
-    font-size: 1.2rem;
+    font-size: 1rem;
+    width: 90%;
     height: 80%;
     text-align: start;
     font-weight: 300;
 }
-form{
+.form-home{
     bottom: 11.5vh;
     left: 102vh;
     position: absolute;
     width: 30%;
     height: 55vh;
     border-radius: 2rem;
+    display: flex;
+    justify-content: center;
     background-color: #ffffff;
     box-shadow: 0px 10px 15px 2px rgba(0, 0, 0, 0.108);
 }
-form h1{
+.form-home h1{
     margin-top: 10%;
 }
-form h3{
+.form-home h3{
     width: 80%;
-    font-size: 1.4rem;
+    font-size: 1.2rem;
     text-align: center;
 }
 .dni-input{
@@ -87,6 +91,7 @@ form h3{
     padding: 1vh;
     font-size: 1rem;
     outline: none;
+    margin: 0 auto;
 }
 .dni-input:hover{
     outline: 1px solid #860E7E;
@@ -95,7 +100,7 @@ form h3{
     color: rgba(147, 147, 147, 0.524);
     font-weight: 600;
 }
-form select{
+.form-home select{
     height: 10%;
     width: 20%;
     border-radius:.4rem 0rem 0rem .4rem;
@@ -105,7 +110,7 @@ form select{
     outline: none;
     border: 1px solid rgba(128, 128, 128, 0.237);
 }
-form select:hover{
+.form-home select:hover{
     outline: 1px solid #860E7E;
 }
 .num-input{

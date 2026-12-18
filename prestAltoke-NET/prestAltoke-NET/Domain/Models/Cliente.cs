@@ -1,0 +1,18 @@
+﻿namespace prestAltoke_NET.Domain.Models
+{
+    public class Cliente
+    {
+        public long id { get; set; }
+        public string correo { get; set; }
+        public string dni { get; set; }
+        public string celular { get; set; }
+
+        public Cliente(long id, string correo, string dni, string celular)
+        {
+            this.id = id;
+            this.correo = correo;
+            this.dni = dni;
+            this.celular = celular;
+        }
+    }
+}

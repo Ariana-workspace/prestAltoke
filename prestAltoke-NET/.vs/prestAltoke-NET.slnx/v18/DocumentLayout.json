@@ -3,12 +3,76 @@
   "WorkspaceRootPath": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C6434D63-B996-478A-B8C4-78EFA468A642}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{C6434D63-B996-478A-B8C4-78EFA468A642}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\application\\port\\in\\permisos\\crearpermisousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\application\\port\\in\\permisos\\crearpermisousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C6434D63-B996-478A-B8C4-78EFA468A642}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C6434D63-B996-478A-B8C4-78EFA468A642}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\application\\port\\in\\modulo\\listarmodulousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\application\\port\\in\\modulo\\listarmodulousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\application\\port\\in\\modulo\\crearmodulousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\application\\port\\in\\modulo\\crearmodulousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\application\\port\\in\\lead\\validarpinusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\application\\port\\in\\lead\\validarpinusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\application\\port\\in\\lead\\pinusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\application\\port\\in\\lead\\pinusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\application\\port\\in\\lead\\registrarleadusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\application\\port\\in\\lead\\registrarleadusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\application\\port\\in\\submodulo\\crearsubmodelousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\application\\port\\in\\submodulo\\crearsubmodelousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\domain\\models\\canal_atencion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\domain\\models\\canal_atencion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\domain\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\domain\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\domain\\models\\asesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\domain\\models\\asesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\domain\\models\\submodulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\domain\\models\\submodulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\domain\\models\\permisos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\domain\\models\\permisos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\domain\\models\\modulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\domain\\models\\modulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\domain\\models\\lead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\domain\\models\\lead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\domain\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\domain\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\domain\\models\\accion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\domain\\models\\accion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|c:\\users\\pc\\desktop\\proyectos\\fullstackprojects\\prestaltoke\\prestaltoke-net\\prestaltoke-net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F26AEBC-AF66-5793-587F-2F150BB1A4A3}|prestAltoke-NET\\prestAltoke-NET.csproj|solutionrelative:prestaltoke-net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +82,235 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrearPermisoUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\permisos\\CrearPermisoUseCase.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Application\\port\\in\\permisos\\CrearPermisoUseCase.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\permisos\\CrearPermisoUseCase.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Application\\port\\in\\permisos\\CrearPermisoUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T01:37:41.892Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "ListarModuloUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\modulo\\ListarModuloUseCase.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Application\\port\\in\\modulo\\ListarModuloUseCase.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\modulo\\ListarModuloUseCase.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Application\\port\\in\\modulo\\ListarModuloUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T01:36:41.386Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrearModuloUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\modulo\\CrearModuloUseCase.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Application\\port\\in\\modulo\\CrearModuloUseCase.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\modulo\\CrearModuloUseCase.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Application\\port\\in\\modulo\\CrearModuloUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T01:35:59.384Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValidarPinUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\lead\\ValidarPinUseCase.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Application\\port\\in\\lead\\ValidarPinUseCase.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\lead\\ValidarPinUseCase.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Application\\port\\in\\lead\\ValidarPinUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T01:35:08.569Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PinUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\lead\\PinUseCase.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Application\\port\\in\\lead\\PinUseCase.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\lead\\PinUseCase.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Application\\port\\in\\lead\\PinUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T01:15:47.387Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistrarLeadUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\lead\\RegistrarLeadUseCase.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Application\\port\\in\\lead\\RegistrarLeadUseCase.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\lead\\RegistrarLeadUseCase.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Application\\port\\in\\lead\\RegistrarLeadUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T01:13:03.076Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CrearSubModeloUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\submodulo\\CrearSubModeloUseCase.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Application\\port\\in\\submodulo\\CrearSubModeloUseCase.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Application\\port\\in\\submodulo\\CrearSubModeloUseCase.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Application\\port\\in\\submodulo\\CrearSubModeloUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T01:01:16.21Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Canal_atencion.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Canal_atencion.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Domain\\Models\\Canal_atencion.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Canal_atencion.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Domain\\Models\\Canal_atencion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T00:59:10.031Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Domain\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Cliente.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Domain\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T00:58:05.333Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Asesor.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Asesor.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Domain\\Models\\Asesor.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Asesor.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Domain\\Models\\Asesor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T00:56:44.849Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Submodulo.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Submodulo.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Domain\\Models\\Submodulo.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Submodulo.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Domain\\Models\\Submodulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T00:54:15.248Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Accion.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Accion.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Domain\\Models\\Accion.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Accion.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Domain\\Models\\Accion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T00:51:44.377Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Permisos.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Permisos.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Domain\\Models\\Permisos.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Permisos.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Domain\\Models\\Permisos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T00:50:38.189Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Estado.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Estado.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Domain\\Models\\Estado.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Estado.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Domain\\Models\\Estado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T00:50:03.28Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Modulo.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Modulo.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Domain\\Models\\Modulo.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Modulo.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Domain\\Models\\Modulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T00:49:14.671Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Lead.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Lead.cs",
+              "RelativeDocumentMoniker": "prestAltoke-NET\\Domain\\Models\\Lead.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Domain\\Models\\Lead.cs",
+              "RelativeToolTip": "prestAltoke-NET\\Domain\\Models\\Lead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T00:40:50.09Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\Program.cs",
               "RelativeDocumentMoniker": "prestAltoke-NET\\Program.cs",
@@ -31,12 +319,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAmwBgAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T22:20:10.283Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 16,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Proyectos\\FullStackProjects\\PrestAltoke\\prestAltoke-NET\\prestAltoke-NET\\appsettings.json",
               "RelativeDocumentMoniker": "prestAltoke-NET\\appsettings.json",

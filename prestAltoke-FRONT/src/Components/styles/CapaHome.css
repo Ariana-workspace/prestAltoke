@@ -1,0 +1,45 @@
+.container-capa{
+    background-color: rgba(0, 0, 0, 0.485);
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    position:fixed;
+    z-index: 10;
+    display: flex;
+}
+.c-validacion{
+    width: 25%;
+    height: 35%;
+    display: flex;
+    padding: 3vh;
+    flex-wrap: wrap;
+    margin: auto;
+    border-radius: .5rem;
+    background-color: white;
+}
+.img-validacion{
+    width: 20%;
+    margin: auto;
+}
+.t-validacion{
+    color: #E74011;
+    width: 100%;
+    text-align: center;
+}
+.d-validacion{
+    width: 100%;
+}
+.p-validacion{
+    width: 70%;
+    text-align: center;
+}
+.btn-validacion{
+    border: none;
+    border-radius: 2rem;
+    background-color: #E74011;
+    color: white;
+    font-weight: 600;
+    width: 30%;
+    height: 14%;
+    margin: 0 auto;
+}
