@@ -4,7 +4,7 @@ public record CrearLeadReq(
         String correo,
         String dni,
         String celular,
-        String asesorId,
+        Long asesorId,
         Long canalAtencion,
         boolean consentimientoDatos,
         boolean consentimientoComercial

@@ -42,7 +42,7 @@ public class LeadController {
                 req.correo(),
                 req.dni(),
                 req.celular(),
-                Long.parseLong(req.asesorId()),
+                req.asesorId(),
                 req.canalAtencion()
 
         );
@@ -57,6 +57,7 @@ public class LeadController {
 
     @PostMapping("/pin/validar")
     public ResponseEntity<Map<String, String>> validarPin(@RequestBody ValidarPinReq req) {
+        System.out.println("[" + req.celular() + "] [" + req.pin() + "]");
         validarPinUseCase.validarPin(req.celular(), req.pin());
         return ResponseEntity.ok(Map.of("mensaje", "PIN validado"));
     }

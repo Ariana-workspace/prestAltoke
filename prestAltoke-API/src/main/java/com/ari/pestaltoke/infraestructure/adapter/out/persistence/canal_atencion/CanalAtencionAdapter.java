@@ -2,8 +2,11 @@ package com.ari.pestaltoke.infraestructure.adapter.out.persistence.canal_atencio
 
 import com.ari.pestaltoke.application.port.out.canal_atencion.CanalRepositoryPort;
 import com.ari.pestaltoke.domain.model.canal_atencion.Canal_atencion;
+import org.springframework.stereotype.Component;
+
 import java.util.List;
 
+@Component
 public class CanalAtencionAdapter implements CanalRepositoryPort {
     private final CanalJpaRepository canalJpaRepository;
 
@@ -19,7 +22,7 @@ public class CanalAtencionAdapter implements CanalRepositoryPort {
     }
 
     @Override
-    public List<Canal_atencion> listarPorAsesorCanales(String codigoAsesor) {
+    public List<Canal_atencion> listarPorAsesorCanales(Long codigoAsesor) {
         return canalJpaRepository.listarPorAsesor(codigoAsesor)
                 .stream()
                 .map(this::aDominio)

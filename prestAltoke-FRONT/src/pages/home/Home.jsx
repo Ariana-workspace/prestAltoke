@@ -49,25 +49,40 @@ const Home = () => {
         </div>
 
         <form className="form-home">
-          <h1>Hazlo fácil y rápido</h1>
-          <h3>Descubre si tienes un préstamo preaprobado y participa en el sorteo</h3>
+          <h3 className="cn">Solicita tu préstamo fácil y rápido</h3>
+          <h1 className="cp">¡Hazlo Altoke!</h1>
+          <h3 className="no-bolder">Solicita tu préstamos y entra al sorteo</h3>
 
-          <input className="dni-input" placeholder="Tu número de DNI aquí"></input>
+         <div className="dni-block">
+          <label className="t-dni" htmlFor="">Datos del cliente</label>
+         <input type="text" name="" value="DNI" className="dni_title"/>
 
-          <select name="" id="0">
-            <option>Operador</option>
-            <option>Claro</option>
-            <option>Movistar</option>
-            <option>Entel</option>
-            <option>Bitel</option>
-          </select>
-          <input className="num-input" placeholder="Tu número de celular aquí"></input>
+         <input className="dni-input" placeholder="Tu número de DNI aquí"></input>
+         </div> 
+
+         <input className="casual-input" placeholder="Tu número de celular aquí"></input>
+         <input className="casual-input" placeholder="El correo electronico aquí"></input>
+
+         <div className="dni-block">
+          <label className="t-dni" htmlFor="">Datos del cliente</label>
+         <input type="text" name="" value="Tu código de asesor aquí" className="code_title"/>
+
+         <select className="select" value="Canal de atención">
+          <option value="">Canal de atención</option>
+         </select>
+         </div> 
+
           <div className="consentimiento">
             <input type="checkbox" />
-            <label htmlFor="">He leído y acepto la <b>Consentimiento para el Tratamiento de mis datos personales con finalidades comerciales</b></label>
+            <label htmlFor="">He leído y acepto el<b>Clausula de Información y consentimiento para tratamiento datos personales</b></label>
           </div>
 
-          <button onClick={mostrarCapa} className="btn-form">Descubrir ahora</button>
+          <div className="consentimiento">
+            <input type="checkbox" />
+            <label htmlFor="">He leído y acepto la <b className="cn">Consentimiento para el Tratamiento de mis datos personales con finalidades comerciales</b></label>
+          </div>
+
+          <button onClick={mostrarCapa} className="btn-form">Registrar cliente</button>
         </form>
       </div>
       <div className="terminos">

@@ -7,6 +7,7 @@ import org.springframework.stereotype.Service;
 
 @Service
 public class CrearCanalService implements CrearCanalUseCase {
+
     private final CanalRepositoryPort port;
 
     public CrearCanalService(CanalRepositoryPort port) {

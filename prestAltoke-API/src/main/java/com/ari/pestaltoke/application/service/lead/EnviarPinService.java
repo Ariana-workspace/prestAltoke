@@ -5,23 +5,20 @@ import com.ari.pestaltoke.application.port.out.lead.PinOtpRepositoryPort;
 import com.ari.pestaltoke.application.port.out.lead.SmsPort;
 import com.ari.pestaltoke.application.port.out.usuario.PasswordPort;
 import com.ari.pestaltoke.domain.model.lead.PinOtp;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
 import java.security.SecureRandom;
 import java.time.LocalDateTime;
 
 @Service
+@RequiredArgsConstructor
 public class EnviarPinService implements PinUseCase {
+
     private final SmsPort smsPort;
     private final PasswordPort passwordPort;
     private final PinOtpRepositoryPort pinPort;
 
-    public EnviarPinService(SmsPort smsPort, PasswordPort passwordPort, PinOtpRepositoryPort pinPort) {
-        this.smsPort = smsPort;
-        this.passwordPort = passwordPort;
-
-        this.pinPort = pinPort;
-    }
 
     @Override
     public void enviarPin(String celular) {

@@ -21,6 +21,11 @@ public class JpaUserAdapter implements UsuarioRepositoryPort {
     }
 
     @Override
+    public Optional<User> buscarPorId(Long id) {
+        return jpa.findById(id).map(this::aDominio);
+    }
+
+    @Override
     public Optional<String> buscarPorEstado(EstadoUser estado) {
         return Optional.empty();
     }
@@ -40,7 +45,6 @@ public class JpaUserAdapter implements UsuarioRepositoryPort {
         e.setNombre(u.getNombre());
         e.setUsername(u.getUsername());
         e.setRol(u.getRol());
-        e.setCodigoAsesor(u.getCodigoAsesor());
         return aDominio(jpa.save(e));
     }
 
@@ -52,8 +56,7 @@ public class JpaUserAdapter implements UsuarioRepositoryPort {
                 EstadoUser.valueOf(e.getEstado()),
                 e.getNombre(),
                 e.getUsername(),
-                e.getRol(),
-                e.getCodigoAsesor()
+                e.getRol()
         );
     }
 }

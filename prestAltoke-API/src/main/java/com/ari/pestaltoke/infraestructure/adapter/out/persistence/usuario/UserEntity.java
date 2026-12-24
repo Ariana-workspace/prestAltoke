@@ -24,8 +24,6 @@ public class UserEntity {
     private String username;
     @Column(name = "rol_id", nullable = false)
     private Long rol;
-    @Column(nullable = false)
-    private String codigoAsesor;
 
 
     public Long getId() { return id; }
@@ -51,10 +49,6 @@ public class UserEntity {
         return rol;
     }
 
-    public String getCodigoAsesor() {
-        return codigoAsesor;
-    }
-
     public void setEstado(String estado) {
         this.estado = estado;
     }
@@ -71,7 +65,4 @@ public class UserEntity {
         this.rol = rol;
     }
 
-    public void setCodigoAsesor(String codigoAsesor) {
-        this.codigoAsesor = codigoAsesor;
-    }
 }

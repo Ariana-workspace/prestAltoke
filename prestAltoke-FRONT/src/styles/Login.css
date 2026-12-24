@@ -26,7 +26,7 @@
     justify-content: center;
     align-self: center;
 }
-form h1{
+.title-login{
     color: #8F1A95;
     height: 10%;
     text-align: center;

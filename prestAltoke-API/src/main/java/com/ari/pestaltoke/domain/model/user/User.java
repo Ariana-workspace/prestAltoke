@@ -26,7 +26,7 @@ public class User{
         this.estado = estado;
     }
     
-    public User(Long id, String email, String passwordHash, EstadoUser estado, String nombre, String username, Long rol, String codigoAsesor) {
+    public User(Long id, String email, String passwordHash, EstadoUser estado, String nombre, String username, Long rol) {
         this.id = id;
         this.email = email;
         this.passwordHash = passwordHash;
@@ -34,7 +34,6 @@ public class User{
         this.nombre = nombre;
         this.username = username;
         this.rol = rol;
-        this.codigoAsesor = codigoAsesor;
     }
 
     public Long getId() {
@@ -65,7 +64,4 @@ public class User{
         return rol;
     }
 
-    public String getCodigoAsesor() {
-        return codigoAsesor;
-    }
 }

@@ -2,9 +2,11 @@ package com.ari.pestaltoke.infraestructure.adapter.out.persistence.pinOut;
 
 import com.ari.pestaltoke.application.port.out.lead.PinOtpRepositoryPort;
 import com.ari.pestaltoke.domain.model.lead.PinOtp;
+import org.springframework.stereotype.Component;
 
 import java.util.Optional;
 
+@Component
 public class PinOtpAdapter implements PinOtpRepositoryPort {
 
     private final PinOtpJpaRepository jpa;
@@ -27,7 +29,7 @@ public class PinOtpAdapter implements PinOtpRepositoryPort {
 
     @Override
     public Optional<PinOtp> buscarUltimoPorCelular(String celular) {
-        return jpa.findByCelular(celular).map(this::aDominio);
+        return jpa.findFirstByCelularOrderByIdDesc(celular).map(this::aDominio);
     }
 
     private PinOtp aDominio(PinOtpEntity e) {

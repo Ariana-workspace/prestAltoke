@@ -1,5 +1,6 @@
 import "../../styles/Recuperacion.css";
 const Recuperacion = () => {
+  console.log("Recuperacion montado, ruta:", window.location.pathname);
   return (
     <div className="container-recu">
       

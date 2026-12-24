@@ -22,7 +22,7 @@ public class RegistroService implements RegistrarUsuarioUseCase {
         if (repo.existePorEmail(email)) {
             throw new EmailYaRegistradoException(email);
         }
-        User nuevo = new User(null, email, passwords.hashear(password), EstadoUser.ACTIVADO, nombre, username, rol, null);
+        User nuevo = new User(null, email, passwords.hashear(password), EstadoUser.ACTIVADO, nombre, username, rol);
         return repo.guardar(nuevo);
 
     }

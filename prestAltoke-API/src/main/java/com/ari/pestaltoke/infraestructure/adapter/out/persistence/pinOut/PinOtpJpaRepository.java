@@ -5,6 +5,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 
 public interface PinOtpJpaRepository extends JpaRepository<PinOtpEntity, Long> {
-    Optional<PinOtpEntity> findByCelular(String celular);
+    Optional<PinOtpEntity> findFirstByCelularOrderByIdDesc(String celular);
 
 }

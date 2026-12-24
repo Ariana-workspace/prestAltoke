@@ -5,5 +5,5 @@ import com.ari.pestaltoke.domain.model.canal_atencion.Canal_atencion;
 import java.util.List;
 
 public interface ListarCanalUseCase {
-    List<Canal_atencion> listarPorAsesorCanales(String codigoAsesor);
+    List<Canal_atencion> listarPorAsesorCanales(Long codigoAsesor);
 }
